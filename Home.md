@@ -15,7 +15,7 @@ This project demonstrates how bridging 3D modeling precision with data-driven wo
 
  Check out the full directory layout and production scripts on GitHub!
 
- [LINK TO YOUR GITHUB REPO]
+ [(https://github.com/RAH333/plant3d-piping-automation-portfolio.git)]
 
 #PipingDesign #Plant3D #ASMEB313 #BIM #EngineeringAutomation #Navisworks #CADWorkflows
 
